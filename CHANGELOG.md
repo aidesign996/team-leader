@@ -1,8 +1,59 @@
 # Changelog
 
+## 0.5.25 — 2026-09-14
+
+**Current formal release / 当前正式版：[v0.5.25](https://github.com/aidesign996/team-leader/releases/latest)**
+
+### 简体中文
+
+本版完善按阶段分工、模型选择和用量经验，让负责人在保持目标与质量标准的前提下管理完成任务的总投入。
+
+- 新任务选型先核对相关官方能力与当前宿主可用性，排除明确不支持的路线；区分未知、不可用与质量尚待验证。
+- 用户授权采用经济路线后，适合的工作从 Luna 的最高支持档开始，目前为 `gpt-5.6-luna / max`。根据证据选择足够的 Sol 或更高模型，不必逐级试遍；已有明确模型选择保持有效。
+- 调档依据实际产物、检查及返工原因，先排查需求、资料、权限和工具等问题，不把一次失误自动判成模型不足。
+- 区分完整可见团队与本轮启用岗位。普通候选方案通常由产品岗自查、负责人审阅；有具体需要才提前调验收岗，正式交付的独立验收保留。
+- 每个可交付工作包记录可取得的用量、配置、结果和返工，把可复用条件纳入原经验入口，支持后续预算和分配判断。
+- 在任务和阶段边界判断上下文相关性、复用有效信息；整理摘要不等于真正压缩，实际压缩须有宿主支持、完成证据及接续检查。
+
+验证范围：通过独立角色的六个文件情境及语义检查、本机包与安装一致性检查，并核对五个既有项目负责人的适用迁移。文件情境为非盲检查，未执行其中示例模型调度或压缩。尚无跨模型质量对照、连续预算预测准确率或净节省比例结论。账号额度变化是共享读数，不能冒称单任务精确费用。Astra 仍是本技能的主要设计和验证目标，经济选择不降低既定质量标准。
+
+### 繁體中文
+
+本版完善按階段分工、模型選擇和用量經驗，讓負責人在維持目標與品質標準的前提下管理完成任務的總投入。
+
+- 新任務選型先核對相關官方能力與目前宿主可用性，排除明確不支援的路線；區分未知、不可用與品質尚待驗證。
+- 使用者授權採用經濟路線後，合適的工作從 Luna 的最高支援檔開始，目前為 `gpt-5.6-luna / max`。依證據選擇足夠的 Sol 或更高模型，不必逐級試遍；既有明確模型選擇保持有效。
+- 調檔依據實際產物、檢查及返工原因，先排查需求、資料、權限和工具等問題，不把一次失誤自動判成模型不足。
+- 區分完整可見團隊與本輪啟用崗位。一般候選方案通常由產品崗自查、負責人審閱；有具體需要才提前調驗收崗，正式交付的獨立驗收保留。
+- 每個可交付工作包記錄可取得的用量、配置、結果和返工，把可複用條件納入原經驗入口，支援後續預算和分配判斷。
+- 在任務和階段邊界判斷上下文相關性、複用有效資訊；整理摘要不等於真正壓縮，實際壓縮須有宿主支援、完成證據及接續檢查。
+
+驗證範圍：通過獨立角色的六個文件情境及語義檢查、本機套件與安裝一致性檢查，並核對五個既有專案負責人的適用遷移。文件情境為非盲檢查，未執行其中範例模型調度或壓縮。尚無跨模型品質對照、連續預算預測準確率或淨節省比例結論。帳號額度變化是共享讀數，不能冒稱單任務精確費用。Astra 仍是本技能的主要設計和驗證目標，經濟選擇不降低既定品質標準。
+
+### English
+
+This version improves task-stage staffing, model selection, and usage-based experience so the lead can manage total completion cost while preserving the owner's goals and quality standards.
+
+- Check relevant official capabilities and current host availability before selecting a route for new work. Exclude explicitly unsupported routes; distinguish unknown support, unavailable access, and unverified quality.
+- When the user authorizes the economical route, start suitable work with Luna at its highest supported effort, currently `gpt-5.6-luna / max`. Evidence can justify choosing an adequate Sol or higher model directly; trying every tier is unnecessary. Preserve explicit model selections.
+- Base changes on artifacts, checks, and rework evidence. First distinguish requirements, data, permission, and tool problems from plausible model limitations; one mistake does not automatically justify an upgrade.
+- Separate the complete visible team from the roles activated for each task. Ordinary design candidates normally receive product self-checks and lead review. Involve acceptance early when there is a concrete need, and retain independent acceptance for formal delivery.
+- Record available usage, configurations, outcomes, and rework for each deliverable work package. Add reusable conditions to the existing experience entry to support later budgeting and allocation.
+- Assess context relevance at task and stage boundaries and reuse valid information. A handoff summary is not actual compaction; compaction requires host support, completion evidence, and a continuity check.
+
+Validation: an independent role completed six document scenarios and semantic checks; local package and installation consistency and applicable migration by five existing project leads were checked. The scenarios were non-blind and did not execute their illustrative model dispatches or compaction. Cross-model quality, sustained forecast accuracy, and net savings have not been established. Account allowance changes are shared readings, not exact per-task charges. Astra remains the primary design and validation target; economical choices do not lower agreed quality standards.
+
+The public package contains 21 Skill files and the MIT license. Publishing this release does not automatically update installed Skills or adopt it in running projects; use the update instructions in the README and preserve custom changes, project records, accepted decisions, key originals, and unfinished work.
+
+公开包包含21个 Skill 文件及MIT许可。发布新版不会自动更新已安装的 Skill，也不会让运行中的项目自动采用；请按README的更新说明操作，并保留自定义修改、项目记录、已确认决定、关键原件和未完成工作。
+
+ZIP SHA-256: `8843310f2e4237d914fd15f293400582b254b435e50514872ee63aa961f655f4`
+
+Manifest SHA-256: `6f95e22da193173f7ab72cc0eea9aeeda4a24490977809fb9a92a1d73fd650d2`
+
 ## 0.5.24 — 2026-09-11
 
-**Current formal release / 当前正式版：[v0.5.24](https://github.com/aidesign996/team-leader/releases/latest)**
+**Historical release / 历史版本：[v0.5.24](https://github.com/aidesign996/team-leader/releases/tag/team-leader-v0.5.24)**
 
 ### What changed / 变化与使用影响
 

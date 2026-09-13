@@ -6,7 +6,7 @@ Lead with the current request and source, unfinished authorized delivery, effect
 
 - Requested outcome and current scope:
 - Current operation and authorized work, with source:
-- Only if automatic effort allocation is adopted: delegated model / effort / budget scope and source, with explicit user overrides:
+- Current investment/budget authority and package usage evidence link; only if automatic allocation is adopted, its model / effort scope and source, with explicit user overrides:
 - Adopted team-leader version / installed entrypoint / role adoption evidence and remaining gaps:
 - Actual adopted implementation plan / product, technical, and acceptance versions or decision links:
 - Usable delivery entry and implementation version:
@@ -50,7 +50,7 @@ Use evidence-based states and existing tracker links where useful. After inserte
 
 Keep accepted task links and verify actual visible titles under the protocol's identity rules. Before starting or resuming execution, recover continuing responsibilities from the role cards through the [team index](docs/TEAM.md), then the current arrangement and assignments above under Coordination; reuse valid context. Keep temporary work items here rather than in the responsibility cards. In team work, verify dispatch/receipt and project access for the roles needed now; suitable solo work retains applicable quality and agreed verification. A role may be idle for this change. Planned or queued tasks are not verified working tasks; record any authorized temporary replacement and its scope here.
 
-Only when using delegated automatic effort allocation, include actual model/effort and runtime evidence in these role records or their linked assignments, with requested settings still awaiting verification and meaningful adjustment reasons where relevant. A delivered setting request does not prove the next turn used it; project adoption does not prove every in-flight role has read the new version. Use existing records, without another report or table.
+For each deliverable package, link the usage record with actual model/effort and runtime evidence for participating roles, coverage gaps, and meaningful changes. Keep any delegated allocation scope here, distinguishing requested settings awaiting verification from actual settings. A delivered setting request does not prove the next turn used it; project adoption does not prove every in-flight role has read the new version. Use existing records, without another report or table.
 
 ## Decisions and results
 
