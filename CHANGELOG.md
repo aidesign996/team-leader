@@ -1,8 +1,59 @@
 # Changelog
 
+## 0.5.26 — 2026-09-14
+
+**Current formal release / 当前正式版：[v0.5.26](https://github.com/aidesign996/team-leader/releases/latest)**
+
+### 简体中文
+
+#### 明确记录归属，完善模型交接
+
+本版沿用现有项目知识结构，让负责人能准确找到职责、当前工作和相关经验，并根据接手者的实际需要交代任务。
+
+- 新项目使用明确的岗位卡和任务记录默认位置；已有项目保留原文件，通过准确入口关联。同一交付的补充、换模与返工继续原记录，避免重复建档。
+- 经验按情境连接到原条目或稳定章节；有新证据时回原处更新，并保留来源、适用条件和反例。
+- 所有模型共用项目AGENTS.md。负责人按任务、工具、已有上下文和实际结果补足关键输入，保留专业判断；不按模型名称机械规定提示长度，也不在精简说明时删除有效要求或参考图。
+- 升级按实际采用版本增量迁移，保留项目特有要求、原工作继续点和写入归属，继续尊重暂停及待决定事项。
+
+验证范围：独立审阅、三组非盲本地连续文件情境，以及源码、安装包与本机文件一致性检查通过。既有项目的本轮适用接续已经核对，其中有遗漏经复核提示后补齐；不宣称全程自主无遗漏。本轮没有实测Luna/Sol切换、长期触发可靠性或净额度节省。既有审美设计、专业分工、用户决定权和独立验收要求保留。
+
+### 繁體中文
+
+#### 明確記錄歸屬，完善模型交接
+
+本版沿用既有專案知識結構，讓負責人能準確找到職責、當前工作與相關經驗，並依接手者的實際需要交代任務。
+
+- 新專案使用明確的職責卡與任務記錄預設位置；既有專案保留原檔案，透過準確入口建立關聯。同一交付的補充、換模與返工持續寫回原記錄，避免重複建檔。
+- 經驗依情境連到原條目或穩定章節；有新證據時回原處更新，保留來源、適用條件與反例。
+- 所有模型共用專案AGENTS.md。負責人依任務、工具、已有上下文與實際結果補足關鍵輸入，保留專業判斷；不按模型名稱機械規定提示長度，也不在精簡說明時刪除有效要求或參考圖。
+- 升級依實際採用版本增量遷移，保留專案特有要求、原工作接續點及寫入歸屬，繼續尊重暫停與待決定事項。
+
+驗證範圍：獨立審閱、三組非盲本地連續檔案情境，以及原始碼、安裝包與本機檔案一致性檢查通過。既有專案的本輪適用接續已核對，其中有遺漏經複核提示後補齊；不宣稱全程自主無遺漏。本輪未實測Luna/Sol切換、長期觸發可靠性或淨額度節省。既有美感設計、專業分工、使用者決定權與獨立驗收要求保留。
+
+### English
+
+#### Stable project records and context-aware handoffs
+
+This release builds on the existing project knowledge structure so leads can locate responsibilities, ongoing work, and relevant experience, then provide the inputs a recipient actually needs.
+
+- New projects receive explicit defaults for role cards and work-package records. Existing projects retain their authoritative files with precise navigation. Additions, model changes, and repairs continue in the same record for the same deliverable.
+- Situation-based experience entries link to their original text or stable sections. New evidence updates the original entry while preserving sources, conditions, and counterexamples.
+- All models share one project AGENTS.md. Leads supplement decisive inputs based on the task, tools, available context, and observed results while preserving professional judgment. Model names do not dictate prompt length; shorter explanations must retain effective requirements and visual references.
+- Upgrades apply the relevant changes from the project's actual adopted baseline, preserving project-specific obligations, continuation points, and write ownership, including pauses and pending decisions.
+
+Validation: independent review, three non-blind local file-continuation scenarios, and source/package/installation consistency checks passed. Bounded adoption in existing projects was also checked; some omissions were repaired after follow-up, so this is not evidence of fully autonomous, omission-free adoption. This release did not test actual Luna/Sol switching, long-term trigger reliability, or net usage savings. Existing visual design, professional ownership, user decision authority, and independent acceptance requirements remain in place.
+
+The public package contains 21 Skill files and the MIT license. Publishing this release does not automatically update installed Skills or adopt it in running projects; use the update instructions in the README and preserve custom changes, project records, accepted decisions, key originals, and unfinished work.
+
+公开包包含21个 Skill 文件及MIT许可。发布新版不会自动更新已安装的 Skill，也不会让运行中的项目自动采用；请按README的更新说明操作，并保留自定义修改、项目记录、已确认决定、关键原件和未完成工作。
+
+ZIP SHA-256: `0d1a93abf9df049c2927cbb58d6dd30f1b4df7937abc971dd6b2b04351d7a3e8`
+
+Manifest SHA-256: `b75754984e18a9854543fc87276968b64bb578edb66906f24bec3f2903b4b7a1`
+
 ## 0.5.25 — 2026-09-14
 
-**Current formal release / 当前正式版：[v0.5.25](https://github.com/aidesign996/team-leader/releases/latest)**
+**Historical release / 历史版本：[v0.5.25](https://github.com/aidesign996/team-leader/releases/tag/team-leader-v0.5.25)**
 
 ### 简体中文
 

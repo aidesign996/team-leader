@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-CN.md)
 
-**Codex · Astra** | **v0.5.25** | **MIT**
+**Codex · Astra** | **v0.5.26** | **MIT**
 
 [Install latest](#start) · [Update](#update) · [Use](#use) · [How it works](#loop) · [Supervision and iteration](#iteration) · [Feedback](#feedback)
 
@@ -21,7 +21,7 @@ Together, these arrangements support complete delivery across continuing project
 
 [Read the complete design article: collaboration, feedback, and experience](https://aidesign996.github.io/ai-practice/article-team-leader.html)
 
-**Current formal release: [0.5.25](https://github.com/aidesign996/team-leader/releases/latest) · 2026-09-14.** This version improves task-stage staffing, model selection, and usage-based experience so the lead can manage total completion cost while preserving the owner's goals and quality standards. [Changes and upgrade requirements](CHANGELOG.md).
+**Current formal release: [0.5.26](https://github.com/aidesign996/team-leader/releases/latest) · 2026-09-14.** This release gives responsibilities, ongoing work, and relevant experience stable homes, then makes model handoffs depend on the task and the recipient's actual context. [Changes and upgrade requirements](CHANGELOG.md).
 
 <a id="start"></a>
 

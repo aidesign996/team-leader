@@ -1,6 +1,6 @@
 # Team Responsibilities
 
-Use this index to reach each role's sole maintained responsibility text. These summaries help select a role; adapt its card to the project's deliverables and stage without maintaining another detailed copy here. Retain visible role titles.
+Use this index to reach each role's sole maintained responsibility text. These summaries help select a role; adapt its card to the project's deliverables and stage without maintaining another detailed copy here. The six links below are the new-project defaults. In an existing project, point each role to its actual authoritative file/stable section, retaining that body in place rather than maintaining a duplicate default card. Responsibility locations, visible task identities, and current dispatch are distinct; retain visible role titles.
 
 - [角色0-团队负责人](../roles/0-team-lead.md): goal, coordination, decisions, progress, and delivery.
 - [角色1-环境搭建](../roles/1-environment.md): usable inputs, tools, and the necessary reproducible environment.
