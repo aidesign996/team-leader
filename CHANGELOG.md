@@ -1,8 +1,62 @@
 # Changelog
 
+## 0.5.27 — 2026-10-17
+
+**Current formal release / 当前正式版：[v0.5.27](https://github.com/aidesign996/team-leader/releases/latest)**
+
+### 简体中文
+
+#### 厘清方案制作与知识承接
+
+本版区分持续的专业责任与某次方案的实际制作人，让授权范围内的本地专业设计、外部 Pro 候选和负责人局部制作都能接回同一项目，并让重要反馈和后续采用保持可追溯。
+
+- 按实际授权选择本地专业设计、外部 Pro 候选后本地采用，或负责人制作范围明确的局部方案。复杂工作仍判断专业分工；MVP 完成不自动转移权限，负责人自审不替代独立验收。
+- 重要反馈在本次修正或交回时更新正确原件与必要经验入口；暂时不能写回时，保留具体位置、责任和依赖。后续相关选择按情境查原案例、比较条件并影响实际动作；没有新知识时不重复造记录。
+- 外部方案分别保留输入版本、实际读取范围、原始输出、本地采用和执行状态。负责人读过资料不等于外部工具已读，候选也不直接成为已采用合同。
+- 保留用户已选的模型、预算和协作权限。三种制作方式不是固定的逐包审批流程；充分委托和仍有效的同范围授权继续复用。
+- 旧项目从实际采用版本增量迁移，保留原岗位、在途任务、停止决定和有效经验；安装、项目采用、活跃任务接续与后续自然复用分别判定。
+
+验证范围：维护方的独立审阅、94处相对链接与49处锚点检查、三组非盲本地连续文件情境，以及源码、公开包、安装结果一致性检查通过。文件情境由同一验收者顺序模拟多个写入者，不是真实并发或完整端到端团队运行。本轮未实际运行外部 Pro/MCP、模型对照、自动压缩或长期自然业务，也不证明长期稳定触发、所有模型可靠或净额度节省。既有用户决定权、专业责任、审美质量与独立验收要求保留。
+
+### 繁體中文
+
+#### 釐清方案製作與知識承接
+
+本版區分持續的專業責任與某次方案的實際製作人，讓授權範圍內的本地專業設計、外部 Pro 候選和負責人局部製作都能接回同一專案，並讓重要回饋和後續採用保持可追溯。
+
+- 依實際授權選擇本地專業設計、外部 Pro 候選後本地採用，或由負責人製作範圍明確的局部方案。複雜工作仍判斷專業分工；MVP 完成不會自動轉移權限，負責人自審不取代獨立驗收。
+- 重要回饋在本次修正或交回時更新正確原件與必要經驗入口；暫時無法寫回時，保留具體位置、責任和依賴。後續相關選擇依情境查找原案例、比較條件並影響實際動作；沒有新知識時不重複建立記錄。
+- 外部方案分別保留輸入版本、實際讀取範圍、原始輸出、本地採用和執行狀態。負責人讀過資料不等於外部工具已讀，候選也不會直接成為已採用合約。
+- 保留使用者已選的模型、預算和協作權限。三種製作方式不是固定的逐包審批流程；充分委託和仍有效的同範圍授權繼續複用。
+- 舊專案從實際採用版本增量遷移，保留原職責、進行中任務、停止決定和有效經驗；安裝、專案採用、活躍任務接續與後續自然複用分別判定。
+
+驗證範圍：維護方的獨立審閱、94處相對連結與49處錨點檢查、三組非盲本地連續檔案情境，以及原始碼、公開套件、安裝結果一致性檢查通過。檔案情境由同一驗收者依序模擬多個寫入者，不是真實並行或完整端到端團隊運行。本輪未實際執行外部 Pro/MCP、模型對照、自動壓縮或長期自然業務，也不證明長期穩定觸發、所有模型可靠或淨額度節省。既有使用者決定權、專業責任、美感品質與獨立驗收要求保留。
+
+### English
+
+#### Clear design production and knowledge continuity
+
+This release separates continuing professional ownership from the producer of a particular design. Authorized local professional design, external Pro candidates with local adoption, and scoped lead-authored design can all return to the same project while important feedback and later adoption remain traceable.
+
+- Select local professional design, an external Pro candidate followed by local adoption, or scoped lead-authored design according to actual authority. Complex work still requires an appropriate division of professional responsibility. Completing an MVP does not transfer authority, and the lead's self-review does not replace independent acceptance.
+- Update the correct original and necessary experience entry when important feedback is repaired or handed back. If writeback is temporarily blocked, retain the exact destination, owner, and dependency. Later related choices retrieve the original case, compare conditions, and affect real action; no new knowledge means no duplicate record.
+- Keep an external design's input version, actual reading coverage, original output, local adoption, and execution state separate. Material read by the lead is not automatically material read by the external tool, and a candidate is not an adopted contract.
+- Preserve the user's selected model, budget, and collaboration authority. The three production arrangements are not a fixed package-by-package approval flow; sufficient delegation and still-valid authorization for the same scope continue to apply.
+- Migrate existing projects incrementally from their actually adopted version, preserving existing roles, in-flight work, stop decisions, and valid experience. Installation, project adoption, active-task continuation, and later natural reuse remain separate facts.
+
+Validation: the maintainer's independent review, checks of 94 relative links and 49 anchors, three non-blind local file-continuation scenarios, and source/public-package/installation consistency checks passed. The file scenarios used one reviewer to simulate multiple writers sequentially; they were not real concurrent or complete end-to-end team runs. This release did not execute external Pro/MCP work, model comparisons, automatic compaction, or long-term natural business use, and does not establish reliable long-term triggering, reliability across all models, or net usage savings. Existing user decision authority, professional ownership, visual quality, and independent acceptance requirements remain in place.
+
+The public package contains 21 Skill files and the MIT license. Publishing this release does not automatically update installed Skills or adopt it in running projects; use the update instructions in the README and preserve custom changes, project records, accepted decisions, key originals, and unfinished work.
+
+公开包包含21个 Skill 文件及MIT许可。发布新版不会自动更新已安装的 Skill，也不会让运行中的项目自动采用；请按README的更新说明操作，并保留自定义修改、项目记录、已确认决定、关键原件和未完成工作。
+
+ZIP SHA-256: `22add96edbd72e88898697b0c666d2519ac5752c61d02bec46623dd6679470c8`
+
+Manifest SHA-256: `c0ae2ec71f42c9c736c63fb62cbb32453a89ef98ef514aa84c14dc54debf2762`
+
 ## 0.5.26 — 2026-09-14
 
-**Current formal release / 当前正式版：[v0.5.26](https://github.com/aidesign996/team-leader/releases/latest)**
+**Historical release / 历史版本：[v0.5.26](https://github.com/aidesign996/team-leader/releases/tag/team-leader-v0.5.26)**
 
 ### 简体中文
 

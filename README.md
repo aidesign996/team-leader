@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-CN.md)
 
-**Codex · Astra** | **v0.5.26** | **MIT**
+**Codex · Astra** | **v0.5.27** | **MIT**
 
 [Install latest](#start) · [Update](#update) · [Use](#use) · [How it works](#loop) · [Supervision and iteration](#iteration) · [Feedback](#feedback)
 
@@ -21,7 +21,7 @@ Together, these arrangements support complete delivery across continuing project
 
 [Read the complete design article: collaboration, feedback, and experience](https://aidesign996.github.io/ai-practice/article-team-leader.html)
 
-**Current formal release: [0.5.26](https://github.com/aidesign996/team-leader/releases/latest) · 2026-09-14.** This release gives responsibilities, ongoing work, and relevant experience stable homes, then makes model handoffs depend on the task and the recipient's actual context. [Changes and upgrade requirements](CHANGELOG.md).
+**Current formal release: [0.5.27](https://github.com/aidesign996/team-leader/releases/latest) · 2026-10-17.** This release separates continuing professional ownership from the producer of a particular design, and makes important feedback, external candidates, and project upgrades easier to carry forward without losing authority or context. [Changes and upgrade requirements](CHANGELOG.md).
 
 <a id="start"></a>
 

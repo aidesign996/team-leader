@@ -1,6 +1,6 @@
 # Technical Design
 
-Maintain the effective methods, technical contracts, and important rationale needed for this project's deliverables. Read the adopted [product agreement](PRODUCT.md), its scope/version and relevant originals; translate them into reliable analysis or feasible production contracts. Keep unresolved experience conflicts and feasible alternatives visible for the lead and product role to resolve before affected work changes the design. Ordinary professional methods remain autonomous within the agreement.
+Maintain the effective methods, technical contracts, and important rationale needed for this project's deliverables. Read the adopted [product agreement](PRODUCT.md), its scope/version and relevant originals; translate them into reliable analysis or feasible production contracts. Keep unresolved experience conflicts and feasible alternatives visible for the lead and current authorized design adopter to resolve before affected work changes the design. Ordinary professional methods remain autonomous within the agreement.
 
 ## Constraints and design
 
@@ -15,4 +15,4 @@ Record consequential unknowns and the smallest useful experiment if one is neede
 
 Describe the necessary checks, failure recovery, and rollback appropriate to the change. Do not require a finished product before development can begin.
 
-The technical role owns meaningful changes to these contracts. Resolve affected product or environment dependencies before adoption. Internal implementation details may remain in code. Current environment suitability, delivered versions, and results are linked from [PROGRESS.md](../PROGRESS.md).
+Technical retains domain responsibility for these contracts; production and adoption follow the current authorized design arrangement under Coordination. Preserve external originals and local adoption in the original package; development receives consistent effective versions, not unadopted suggestions. Resolve affected product or environment dependencies before adoption. Internal implementation details may remain in code. Current environment suitability, delivered versions, and results are linked from [PROGRESS.md](../PROGRESS.md).

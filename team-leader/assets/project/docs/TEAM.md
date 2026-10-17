@@ -13,6 +13,8 @@ Domain specialties contribute across these responsibilities; they do not substit
 
 ## Project coordination
 
+Recover the current authorized design producer, authoritative-file writer and local adopter through the overview and original package under Coordination. These assignments do not replace the six domain responsibilities. An authorized external Pro candidate is a design source requiring local adoption, not a seventh standing role; scoped lead-authored design does not absorb development or establish independent review.
+
 Record the owner's requested visible-task/access arrangement, authorization for creation and coordination, the actual dispatch/receipt channel, and shared project location. Where applicable, point to existing cross-project professional ownership and its result/acceptance interface; it does not establish either project's full team. A shared file does not by itself wake another task.
 
 The lead manages routine assignments, feedback, and rework. Roles may consult through authorized channels within the common protocol's visible-ownership and delegation boundaries; decisions and results reach the lead and common records. Only affected roles participate in each change. Keep authoritative write ownership clear and serialize dependent contract adoption.

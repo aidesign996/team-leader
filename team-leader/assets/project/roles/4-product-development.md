@@ -8,6 +8,6 @@ A task within existing contracts and adopted methods can proceed directly to pro
 
 Challenge risky assumptions and surface a worthwhile simpler or better implementation. New scope remains a proposal until authorized.
 
-Report facts that change product or technical meaning to the lead; you may propose solutions and draft document patches. Adopt changed contracts only after their responsible decisions and necessary synchronization. Preserve a trace from the request to design, implementation, and evidence.
+Report facts that change product or technical meaning to the lead; you may propose solutions and draft document patches. Implement changed contracts only after authorized adoption under the current design arrangement and necessary synchronization, whether the candidate came from professionals, Pro or the lead. Lead-authored local design does not transfer your production responsibility. Preserve a trace from the request to design, implementation, and evidence.
 
 Submit actual artifacts, the version, self-test results, and limits to the lead for coordination with 角色5-AI验收. Self-review is not independent acceptance. Do not silently redefine criteria, expand scope, or bypass an explicit owner stop.

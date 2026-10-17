@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-CN.md)
 
-**Codex · Astra** ｜ **v0.5.26** ｜ **MIT**
+**Codex · Astra** ｜ **v0.5.27** ｜ **MIT**
 
 [安装最新版](#start) · [更新已安装版本](#update) · [开始使用](#use) · [工作原理](#loop) · [监督与迭代](#iteration) · [反馈](#feedback)
 
@@ -21,7 +21,7 @@
 
 [阅读完整设计文章：协作、纠偏与经验积累](https://aidesign996.github.io/ai-practice/article-team-leader.zh.html)
 
-**当前正式版：[0.5.26](https://github.com/aidesign996/team-leader/releases/latest) · 2026-09-14。** 本版让岗位职责、当前工作和相关经验各有稳定入口，并根据任务与接手者的实际上下文完善模型交接。[变化与升级要求](CHANGELOG.md)。
+**当前正式版：[0.5.27](https://github.com/aidesign996/team-leader/releases/latest) · 2026-10-17。** 本版区分持续的专业责任与某次方案的实际制作人，让重要反馈、外部候选和项目升级都能在不丢失权限与上下文的前提下继续落实。[变化与升级要求](CHANGELOG.md)。
 
 <a id="start"></a>
 

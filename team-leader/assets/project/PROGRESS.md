@@ -5,10 +5,10 @@ Lead with the current request and source, unfinished authorized delivery, effect
 ## Current goal and next action
 
 - Requested outcome and current scope:
-- Current operation and authorized work, with source and exact current package record through the [task-record index](reports/README.md):
+- Current operation, authorized design production/adoption arrangement, and exact current package/decision through the [task-record index](reports/README.md):
 - Current investment/budget authority and package usage evidence link; only if automatic allocation is adopted, its model / effort scope and source, with explicit user overrides:
 - Actual project root / accessible skill entrypoint and protocol location / installed and adopted versions / role adoption evidence and remaining gaps:
-- Actual adopted implementation plan / product, technical, and acceptance versions or decision links:
+- Actual adopted plan / product, technical and acceptance versions; external originals, local adoption and pending dependencies via the original package:
 - Usable delivery entry and implementation version:
 - Delivered and still-undelivered scope / next action, dependency, and responsible role:
 - Important owner decision needed, if any:
@@ -16,7 +16,7 @@ Lead with the current request and source, unfinished authorized delivery, effect
 
 ## Project map
 
-Map each area to an existing file or section; adapt these default paths to the actual project. Keep this as the single maintained map. Mark missing content at its home, rather than leaving a link to a nonexistent file.
+Map each area to an existing file or section; adapt these default paths to the actual project. Keep this as the single maintained map; package-specific producer/adopter/writer arrangements link to the package rather than replacing these domain responsibilities. Mark missing content at its home, rather than leaving a link to a nonexistent file.
 
 | Area | Actual home | Maintainer |
 |---|---|---|

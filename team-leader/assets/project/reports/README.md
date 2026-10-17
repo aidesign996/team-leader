@@ -6,10 +6,12 @@ For a new project, when its first complete package actually exists, the lead ass
 
 A package record can be updated: keep dated requirements, consequential dispatch adaptations and sources, decisions/authority, results, rework, and closeout at the same location across stages and model changes. Create a new package only for a distinct deliverable scope with its own continuation. Professional reports, images and logs can remain separate artifacts linked from the package, not additional synonymous packages. Coordinate shared write ownership rather than having each role create or overwrite the package.
 
+For an external design engagement, preserve the actual input baseline/reading gaps, original outputs (or explicitly labeled page transcriptions), local adoption/modification/rejection with authority and reasons, and the contract versions handed downstream. Keep revision provenance; original output is not current adopted meaning. Important corrections integrate into their proper originals and necessary discovery links with the current repair/handoff; record pending content, destination, writer and dependency here if integration is blocked, without another writeback ledger.
+
 A useful change remains traceable:
 reason/request -> decision and authority -> affected contracts and implementation -> actual verification evidence.
 
-For prototype review, identify the actual artifact and consequential findings. For AI acceptance, identify the delivered version, effective criteria, observed behavior, reproducible issues, and unverified areas. Self-test and independent acceptance remain distinct.
+For prototype review, identify the actual artifact and consequential findings. For AI acceptance, identify the delivered version, effective criteria, observed behavior, reproducible issues, and unverified areas. Author self-check, lead whole-result judgment and independent acceptance remain distinct; supplied known-issue regressions retain their sources and are separate from newly discovered issues.
 
 For each package, retain or link its available usage, boundaries, actual settings, result, and coverage under Reasoning effort and work investment. Continue an existing usage table and point to its exact package entry/range rather than copying a second account; otherwise a simple entry in the package suffices. Account changes remain shared observations, not exact attributable costs. Missing coverage stays explicit even when no new lesson is warranted.
 
