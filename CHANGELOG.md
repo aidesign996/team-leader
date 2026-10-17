@@ -8,6 +8,8 @@
 
 #### 厘清方案制作与知识承接
 
+**说明勘误（2026-10-17）：** 本次只更正 `main` 上 CHANGELOG 与 Release body 的验证范围表述；`team-leader-v0.5.27` 标签不移动，标签内的22个 Skill 公开文件及三项发行附件字节不变，仍与原始0.5.27发行一致。
+
 本版区分持续的专业责任与某次方案的实际制作人，让授权范围内的本地专业设计、外部 Pro 候选和负责人局部制作都能接回同一项目，并让重要反馈和后续采用保持可追溯。
 
 - 按实际授权选择本地专业设计、外部 Pro 候选后本地采用，或负责人制作范围明确的局部方案。复杂工作仍判断专业分工；MVP 完成不自动转移权限，负责人自审不替代独立验收。
@@ -16,11 +18,13 @@
 - 保留用户已选的模型、预算和协作权限。三种制作方式不是固定的逐包审批流程；充分委托和仍有效的同范围授权继续复用。
 - 旧项目从实际采用版本增量迁移，保留原岗位、在途任务、停止决定和有效经验；安装、项目采用、活跃任务接续与后续自然复用分别判定。
 
-验证范围：维护方的独立审阅、94处相对链接与49处锚点检查、三组非盲本地连续文件情境，以及源码、公开包、安装结果一致性检查通过。文件情境由同一验收者顺序模拟多个写入者，不是真实并发或完整端到端团队运行。本轮未实际运行外部 Pro/MCP、模型对照、自动压缩或长期自然业务，也不证明长期稳定触发、所有模型可靠或净额度节省。既有用户决定权、专业责任、审美质量与独立验收要求保留。
+验证范围：维护方的独立审阅、94处相对链接与49处锚点检查、三组非盲本地连续文件情境，以及源码、公开包、安装结果一致性检查通过。文件情境由同一验收者顺序模拟多个写入者，不是真实并发或完整端到端团队运行。上述独立文件情境未实际调用外部 Pro/MCP，也未覆盖模型对照、自动压缩或长期自然业务；本维护轮另有已记录的外部读取与 Pro 方案生成/接回，但两类证据都不证明长期稳定触发、所有模型可靠或净额度节省。既有用户决定权、专业责任、审美质量与独立验收要求保留。
 
 ### 繁體中文
 
 #### 釐清方案製作與知識承接
+
+**說明勘誤（2026-10-17）：** 本次只更正 `main` 上 CHANGELOG 與 Release body 的驗證範圍表述；`team-leader-v0.5.27` 標籤不移動，標籤內的22個 Skill 公開檔案及三項發行附件位元組不變，仍與原始0.5.27發行一致。
 
 本版區分持續的專業責任與某次方案的實際製作人，讓授權範圍內的本地專業設計、外部 Pro 候選和負責人局部製作都能接回同一專案，並讓重要回饋和後續採用保持可追溯。
 
@@ -30,11 +34,13 @@
 - 保留使用者已選的模型、預算和協作權限。三種製作方式不是固定的逐包審批流程；充分委託和仍有效的同範圍授權繼續複用。
 - 舊專案從實際採用版本增量遷移，保留原職責、進行中任務、停止決定和有效經驗；安裝、專案採用、活躍任務接續與後續自然複用分別判定。
 
-驗證範圍：維護方的獨立審閱、94處相對連結與49處錨點檢查、三組非盲本地連續檔案情境，以及原始碼、公開套件、安裝結果一致性檢查通過。檔案情境由同一驗收者依序模擬多個寫入者，不是真實並行或完整端到端團隊運行。本輪未實際執行外部 Pro/MCP、模型對照、自動壓縮或長期自然業務，也不證明長期穩定觸發、所有模型可靠或淨額度節省。既有使用者決定權、專業責任、美感品質與獨立驗收要求保留。
+驗證範圍：維護方的獨立審閱、94處相對連結與49處錨點檢查、三組非盲本地連續檔案情境，以及原始碼、公開套件、安裝結果一致性檢查通過。檔案情境由同一驗收者依序模擬多個寫入者，不是真實並行或完整端到端團隊運行。上述獨立檔案情境未實際呼叫外部 Pro/MCP，也未涵蓋模型對照、自動壓縮或長期自然業務；本維護輪另有已記錄的外部讀取與 Pro 方案生成/接回，但兩類證據都不證明長期穩定觸發、所有模型可靠或淨額度節省。既有使用者決定權、專業責任、美感品質與獨立驗收要求保留。
 
 ### English
 
 #### Clear design production and knowledge continuity
+
+**Release-note correction (2026-10-17):** This changes only the validation-scope wording in the CHANGELOG on `main` and in the Release body. The `team-leader-v0.5.27` tag does not move; the 22 public Skill files in the tag and all three release attachments remain byte-for-byte unchanged and still match the original 0.5.27 release.
 
 This release separates continuing professional ownership from the producer of a particular design. Authorized local professional design, external Pro candidates with local adoption, and scoped lead-authored design can all return to the same project while important feedback and later adoption remain traceable.
 
@@ -44,7 +50,7 @@ This release separates continuing professional ownership from the producer of a 
 - Preserve the user's selected model, budget, and collaboration authority. The three production arrangements are not a fixed package-by-package approval flow; sufficient delegation and still-valid authorization for the same scope continue to apply.
 - Migrate existing projects incrementally from their actually adopted version, preserving existing roles, in-flight work, stop decisions, and valid experience. Installation, project adoption, active-task continuation, and later natural reuse remain separate facts.
 
-Validation: the maintainer's independent review, checks of 94 relative links and 49 anchors, three non-blind local file-continuation scenarios, and source/public-package/installation consistency checks passed. The file scenarios used one reviewer to simulate multiple writers sequentially; they were not real concurrent or complete end-to-end team runs. This release did not execute external Pro/MCP work, model comparisons, automatic compaction, or long-term natural business use, and does not establish reliable long-term triggering, reliability across all models, or net usage savings. Existing user decision authority, professional ownership, visual quality, and independent acceptance requirements remain in place.
+Validation: the maintainer's independent review, checks of 94 relative links and 49 anchors, three non-blind local file-continuation scenarios, and source/public-package/installation consistency checks passed. The file scenarios used one reviewer to simulate multiple writers sequentially; they were not real concurrent or complete end-to-end team runs. Those independent file scenarios did not themselves invoke external Pro/MCP tools and did not cover model comparisons, automatic compaction, or long-term natural business use. Separate recorded maintenance work did include external reading and Pro proposal generation/handoff; neither evidence set establishes reliable long-term triggering, reliability across all models, or net usage savings. Existing user decision authority, professional ownership, visual quality, and independent acceptance requirements remain in place.
 
 The public package contains 21 Skill files and the MIT license. Publishing this release does not automatically update installed Skills or adopt it in running projects; use the update instructions in the README and preserve custom changes, project records, accepted decisions, key originals, and unfinished work.
 
