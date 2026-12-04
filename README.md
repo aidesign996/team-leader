@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-CN.md)
 
-**Codex · Astra** | **v0.5.31** | **MIT**
+**Codex · Astra** | **v0.5.32** | **MIT**
 
 [Install latest](#start) · [Update](#update) · [Use](#use) · [How it works](#loop) · [Supervision and iteration](#iteration) · [Feedback](#feedback)
 
@@ -21,7 +21,7 @@ Together, these arrangements support complete delivery across continuing project
 
 [Read the complete design article: collaboration, feedback, and experience](https://aidesign996.github.io/ai-practice/article-team-leader.html)
 
-**Current formal release: [0.5.31](https://github.com/aidesign996/team-leader/releases/tag/team-leader-v0.5.31) · 2026-12-04.** Plan the work around the user’s decision, check the result in the way they will use it, and hand over the editable source or recovery path. [Changes and upgrade notes](CHANGELOG.md).
+**Current formal release: [0.5.32](https://github.com/aidesign996/team-leader/releases/tag/team-leader-v0.5.32) · 2026-12-04.** Check the actual downstream result and any recovery path. The delivery clock includes intake, review and handoff. [Changes and upgrade notes](CHANGELOG.md).
 
 <a id="start"></a>
 
@@ -54,12 +54,13 @@ Read the [change history](CHANGELOG.md) since your installed version, including 
 
 ### Upgrading from public 0.5.27
 
-Versions 0.5.28–0.5.30 were maintenance baselines. These changes reach users of public 0.5.27 together in 0.5.31.
+Public 0.5.27 users receive the changes from 0.5.28 through 0.5.32 in one update. The accepted 0.5.31 candidate is the parent of this release.
 
 - **0.5.28 · Handoff.** Keep the existing lead and accepted decisions. A research-only stage limits what the lead may do now; a continuing assignment still carries responsibility for the project. A one-off review grants only the requested review.
 - **0.5.29 · Workspace.** Locate the authoritative project root and the user’s entry point before creating or moving a workspace. Check host-controlled paths and protect uncommitted, untracked and important ignored files. Verify what packaging and sync tools collect.
 - **0.5.30 · Time.** State the start, estimated range and finish times for the stage and overall delivery. Report a likely miss promptly and report the variance at the original upper bound. Unless the owner specifies otherwise, allow at most 20% of the original upper duration as a buffer. At the first applicable hard stop, stop and review before resuming. Retries retain the original clocks. Report actual elapsed time even on early delivery.
 - **0.5.31 · Delivery.** Define the intended use and tradeoffs, choose a feasible method, produce the result, check the delivered version against that use, and hand it over with its state and editable source or recovery path. Compare relevant prior work with current conditions before reusing a method. Apply these steps proportionately in solo and team work.
+- **0.5.32 · Check the handoff.** Start timing with the first substantive reading and include review and handoff. Bound long calls where the host supports it and report any late return. At a decision point, check whether the conditions behind an earlier method still hold. If a generator breaks, test the recovery path through the output the user will actually use. Identify any required professional sign-off separately. Check available usage and documented model/tool capabilities before committing more resources.
 
 <a id="use"></a>
 
