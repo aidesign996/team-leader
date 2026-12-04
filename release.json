@@ -1,11 +1,17 @@
 {
-  "version": "0.5.27",
-  "date": "2026-10-17",
+  "version": "0.5.31",
+  "date": "2026-12-04",
   "repository": "https://github.com/aidesign996/team-leader",
-  "tag": "team-leader-v0.5.27",
+  "tag": "team-leader-v0.5.31",
   "latestUrl": "https://github.com/aidesign996/team-leader/releases/latest",
-  "zip": "team-leader-0.5.27.zip",
-  "zipSha256": "22add96edbd72e88898697b0c666d2519ac5752c61d02bec46623dd6679470c8",
-  "manifest": "team-leader-0.5.27.manifest.json",
-  "manifestSha256": "c0ae2ec71f42c9c736c63fb62cbb32453a89ef98ef514aa84c14dc54debf2762"
+  "zip": "team-leader-0.5.31.zip",
+  "zipSha256": "8bd4ebff18ec280377bf2ea82ddc95095ced9b0f3ebbbcb4c9a816d4932f7d60",
+  "manifest": "team-leader-0.5.31.manifest.json",
+  "manifestSha256": "0bad08d983e69ec41104e47983f218dac619de0a163007ee49ff8ac4d7bc7b58",
+  "maintenanceCore": {
+    "files": 21,
+    "zipSha256": "3fe608850573c884a95b8a235315d93a9d34ccf3b258417cb43aabd83019d119",
+    "manifestSha256": "be711ceeb7eefc006b3d3a96b224cf86c50f30fe42b23c03e68a202c6840d808"
+  },
+  "publicFileCount": 22
 }

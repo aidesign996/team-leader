@@ -2,7 +2,7 @@
 
 [English](README.md) · [繁體中文](README.zh-Hant.md) · [简体中文](README.zh-CN.md)
 
-**Codex · Astra** | **v0.5.27** | **MIT**
+**Codex · Astra** | **v0.5.31** | **MIT**
 
 [Install latest](#start) · [Update](#update) · [Use](#use) · [How it works](#loop) · [Supervision and iteration](#iteration) · [Feedback](#feedback)
 
@@ -21,7 +21,7 @@ Together, these arrangements support complete delivery across continuing project
 
 [Read the complete design article: collaboration, feedback, and experience](https://aidesign996.github.io/ai-practice/article-team-leader.html)
 
-**Current formal release: [0.5.27](https://github.com/aidesign996/team-leader/releases/latest) · 2026-10-17.** This release separates continuing professional ownership from the producer of a particular design, and makes important feedback, external candidates, and project upgrades easier to carry forward without losing authority or context. [Changes and upgrade requirements](CHANGELOG.md).
+**Current formal release: [0.5.31](https://github.com/aidesign996/team-leader/releases/tag/team-leader-v0.5.31) · 2026-12-04.** Plan the work around the user’s decision, check the result in the way they will use it, and hand over the editable source or recovery path. [Changes and upgrade notes](CHANGELOG.md).
 
 <a id="start"></a>
 
@@ -38,7 +38,7 @@ The host must support installing and reading Skills. Complete any required permi
 
 1. Open the [latest formal release](https://github.com/aidesign996/team-leader/releases/latest). Under Assets, download `team-leader-VERSION.zip` and extract the complete `team-leader` folder.
 2. Put it in your personal `~/.agents/skills/` or the project's `.agents/skills/`, preserving references, templates, and relative paths. Avoid an extra nested folder.
-3. Select Team Leader or mention `$team-leader` in a project conversation. Confirm that it can read the version in `SKILL.md`; reopen the conversation or restart Codex if it is not discovered. This release includes 21 Skill files and an MIT license.
+3. Select Team Leader or mention `$team-leader` in a project conversation. Confirm that it can read the version in `SKILL.md`; reopen the conversation or restart Codex if it is not discovered. Use the public ZIP for installation. Its 22 files are the 21 core Skill files plus the original MIT license at `team-leader/LICENSE`. The public manifest covers all 22.
 
 </details>
 
@@ -51,6 +51,15 @@ The host must support installing and reading Skills. Complete any required permi
 > Check Team Leader's latest formal release. Back up the old package and custom changes, then update the complete Skill. Preserve project records, accepted decisions, and unfinished work. Check the installed version, have the existing lead adopt relevant changes, and continue toward the original goal.
 
 Read the [change history](CHANGELOG.md) since your installed version, including impact and upgrade requirements. Compare custom changes before merging them. Installation and the rules actually adopted by a project are separate states; record adoption after migration.
+
+### Upgrading from public 0.5.27
+
+Versions 0.5.28–0.5.30 were maintenance baselines. These changes reach users of public 0.5.27 together in 0.5.31.
+
+- **0.5.28 · Handoff.** Keep the existing lead and accepted decisions. A research-only stage limits what the lead may do now; a continuing assignment still carries responsibility for the project. A one-off review grants only the requested review.
+- **0.5.29 · Workspace.** Locate the authoritative project root and the user’s entry point before creating or moving a workspace. Check host-controlled paths and protect uncommitted, untracked and important ignored files. Verify what packaging and sync tools collect.
+- **0.5.30 · Time.** State the start, estimated range and finish times for the stage and overall delivery. Report a likely miss promptly and report the variance at the original upper bound. Unless the owner specifies otherwise, allow at most 20% of the original upper duration as a buffer. At the first applicable hard stop, stop and review before resuming. Retries retain the original clocks. Report actual elapsed time even on early delivery.
+- **0.5.31 · Delivery.** Define the intended use and tradeoffs, choose a feasible method, produce the result, check the delivered version against that use, and hand it over with its state and editable source or recovery path. Compare relevant prior work with current conditions before reusing a method. Apply these steps proportionately in solo and team work.
 
 <a id="use"></a>
 
