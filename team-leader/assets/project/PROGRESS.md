@@ -7,7 +7,8 @@ Lead with the current request and source, unfinished authorized delivery, effect
 - Requested outcome and current scope:
 - Current operation, authorized design production/adoption arrangement, and exact current package/decision through the [task-record index](reports/README.md):
 - Current investment/budget authority and package usage evidence link; only if automatic allocation is adopted, its model / effort scope and source, with explicit user overrides:
-- Actual project root / accessible skill entrypoint and protocol location / installed and adopted versions / role adoption evidence and remaining gaps:
+- Everyday project entry / authoritative root / actual layout or exact existing reference, including relevant auxiliary purposes, control and retention boundaries, and external exceptions under Lifecycle:
+- Accessible skill entrypoint and protocol location / installed and adopted versions / role adoption evidence and remaining gaps:
 - Actual adopted plan / product, technical and acceptance versions; external originals, local adoption and pending dependencies via the original package:
 - Usable delivery entry and implementation version:
 - Delivered and still-undelivered scope / next action, dependency, and responsible role:

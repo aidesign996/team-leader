@@ -27,3 +27,13 @@ The team core is self-contained: meaningful task briefs, coordination, critical 
 Useful specialist resources provide domain constraints, maintained standards, verified tools, or reusable assets. Preserve project-specific resource settings in docs/METHODOLOGY.md or its existing equivalent. Read applicable skill instructions when using one, resolving conflicts according to actual instruction priority and task authority. Do not import another skill's default team, document tree, approval ceremony, or unbounded polish loop. Build a new specialist skill only when recurring work and demonstrated benefit justify reusable guidance, not to fill a role label.
 
 Research mutable external facts when needed using authoritative sources. Reuse adequate material and state its limits. A missing research tool does not justify invented citations, and using a tool does not by itself demonstrate professional quality.
+
+## Small distinguishing checks
+
+Use these only when the stated risk exists; they do not add a compulsory experiment or output format.
+
+| Concrete uncertainty | Small useful check | Limit of the result |
+|---|---|---|
+| A corrected input may leave the user's summary stale | Rebuild/read the actual downstream result with a case whose old and new answers differ | Correct source readback alone cannot pass this check |
+| A handoff may have only the final artifact | Restore the critical source and inputs in a clean copy and run the declared or equivalent generation route | Byte equality is only claimed when the format/build is deterministic and actually compared |
+| A timing promise may exceed host control | Compare a bounded local timeout with an uninterruptible or unsupported route, recording actual elapsed time | A script timer does not prove interruption of an agent or remote tool |

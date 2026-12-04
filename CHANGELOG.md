@@ -1,8 +1,46 @@
 # Changelog
 
+## 0.5.32 — 2026-12-04
+
+### Upgrading from public 0.5.27
+
+Public 0.5.27 users receive the changes from 0.5.28 through 0.5.32 in one update. The accepted 0.5.31 candidate is the parent of this release.
+
+- **0.5.28 · Handoff.** Keep the existing lead and accepted decisions. A research-only stage limits what the lead may do now; a continuing assignment still carries responsibility for the project. A one-off review grants only the requested review.
+- **0.5.29 · Workspace.** Locate the authoritative project root and the user’s entry point before creating or moving a workspace. Check host-controlled paths and protect uncommitted, untracked and important ignored files. Verify what packaging and sync tools collect.
+- **0.5.30 · Time.** State the start, estimated range and finish times for the stage and overall delivery. Report a likely miss promptly and report the variance at the original upper bound. Unless the owner specifies otherwise, allow at most 20% of the original upper duration as a buffer. At the first applicable hard stop, stop and review before resuming. Retries retain the original clocks. Report actual elapsed time even on early delivery.
+- **0.5.31 · Delivery.** Define the intended use and tradeoffs, choose a feasible method, produce the result, check the delivered version against that use, and hand it over with its state and editable source or recovery path. Compare relevant prior work with current conditions before reusing a method. Apply these steps proportionately in solo and team work.
+- **0.5.32 · Check the handoff.** Start timing with the first substantive reading and include review and handoff. Bound long calls where the host supports it and report any late return. At a decision point, check whether the conditions behind an earlier method still hold. If a generator breaks, test the recovery path through the output the user will actually use. Identify any required professional sign-off separately. Check available usage and documented model/tool capabilities before committing more resources.
+
+Use the public ZIP for installation. Its 22 files are the 21 core Skill files plus the original MIT license at `team-leader/LICENSE`. The public manifest covers all 22.
+
+### 从上一公开版 0.5.27 升级
+
+从公开版 0.5.27 一次更新到 0.5.32，即可获得以下五版的变化。0.5.32 直接沿用已验收的 0.5.31 候选提交。
+
+- **0.5.28 · 接任。** 接续现任负责人和已经确定的决定。若当前只获准调研，负责人在这个阶段做调研，持续委托的项目责任仍然有效。一次性审阅只按审阅范围执行。
+- **0.5.29 · 目录规划。** 创建或迁移工作区前，先找到权威项目根和用户日常入口，核实宿主实际控制的路径。保护未提交、未跟踪及重要的已忽略文件，并检查打包和同步工具实际收集哪些目录。
+- **0.5.30 · 估时与停点。** 开工说明阶段及整包的开始时间、预计用时与完成时间。判断可能超时时及时告知，到原上限仍未完成就报告偏差。除非用户另有约定，缓冲最多为原上限时长的 20%。先到的硬停点生效，停下复盘后再决定是否恢复。重试沿用原时钟，提前完成也交代实耗。
+- **0.5.31 · 实质交付。** 明确用户要拿结果做什么和有哪些取舍，选择可行方法，制作成品，按实际用途核验交付版本，再交回结果、状态与可编辑源件或恢复路径。复用经验前先比对当前条件；单人和团队均按任务轻重落实。
+- **0.5.32 · 核验实际交付。** 从首次实质阅读计时，复验和交回都算在内。长调用按宿主能力设限，返回晚了就报告实际时间。借用旧经验前，先看当时的条件今天是否成立。若生成器失效，就用保留的输入走一遍恢复路径，检查读者最终拿到的成品。项目要求专业签认时，单列签认人和状态。增加投入前核对可用额度及模型和工具的能力依据。
+
+安装用公开 ZIP 共 22 个文件：21 个 Skill 核心文件，加上原版 MIT 许可全文 `team-leader/LICENSE`。公开清单校验全部 22 项。
+
+### 從上一個公開版本 0.5.27 升級
+
+從公開版 0.5.27 一次更新至 0.5.32，即可取得以下五版變更。0.5.32 直接承接已驗證的 0.5.31 候選提交。
+
+- **0.5.28 · 接任。** 沿用現任負責人及已確定的決議。若目前僅獲准調研，負責人在此階段進行調研，長期委託的專案責任仍然有效。一次性審閱依該次委託的範圍執行。
+- **0.5.29 · 目錄規劃。** 建立或遷移工作區前，先找出權威專案根目錄及使用者平時的入口，確認宿主實際控制的路徑。保護尚未提交、未追蹤及重要的已忽略檔案，並檢查打包與同步工具實際收集哪些目錄。
+- **0.5.30 · 估時與停點。** 開工時說明階段與整體交付的開始時間、預估工時及完成時間。預判可能逾時便告知，到原上限仍未完成就說明差額。除非使用者另有約定，緩衝最多為原上限時長的 20%。以最先到達的硬停點為準，停下檢討後再決定是否繼續。重試沿用原時鐘，提早完成也要說明實耗。
+- **0.5.31 · 實質交付。** 確認使用者取得成果後要做什麼及其取捨，選擇可行的方法，製作成品，依實際用途驗證交付版本，再交付成果、狀態與可編輯的原始檔或還原路徑。沿用過去的方法前先比對目前條件；個人與團隊皆依工作規模落實。
+- **0.5.32 · 驗證實際交付。** 從首次實質閱讀開始計時，包含複驗及交付。長時間呼叫依宿主能力設限，逾時返回便說明實際時間。沿用過去的經驗前，先看當時的條件今天是否成立。若產生工具失效，就從保存的輸入實測還原流程，檢查讀者最後取得的成品。專案要求專業簽核時，另列簽核人與狀態。增加投入前核對可用額度及模型和工具的能力依據。
+
+安裝用的公開 ZIP 共 22 個檔案，包含 21 個 Skill 核心檔案及 MIT 授權全文 `team-leader/LICENSE`。公開清單涵蓋全部 22 項。
+
 ## 0.5.27 — 2026-10-17
 
-**Current formal release / 当前正式版：[v0.5.27](https://github.com/aidesign996/team-leader/releases/latest)**
+[v0.5.27](https://github.com/aidesign996/team-leader/releases/tag/team-leader-v0.5.27)
 
 ### 简体中文
 
